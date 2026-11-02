@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Login FirebaseUI</string>
+    <string name="gcm_defaultSenderId" translatable="false">656390831806</string>
+    <string name="google_api_key" translatable="false">AIzaSyAuy-jSLkiScolPx6ry7NQoOuhyUTLbItc</string>
+    <string name="google_app_id" translatable="false">1:656390831806:android:2eb0980bb35915fecae8ef</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAuy-jSLkiScolPx6ry7NQoOuhyUTLbItc</string>
+    <string name="google_storage_bucket" translatable="false">appandroid-65e8d.firebasestorage.app</string>
+    <string name="project_id" translatable="false">appandroid-65e8d</string>
+</resources>
